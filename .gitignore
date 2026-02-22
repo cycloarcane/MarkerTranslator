@@ -1,0 +1,12 @@
+# Android/Gradle gitignore
+.gradle
+build/
+local.properties
+.DS_Store
+*.iml
+.idea
+capture/
+.externalNativeBuild
+.cxx
+*.apk
+*.jks
